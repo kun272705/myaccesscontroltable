@@ -1,4 +1,4 @@
-CREATE TABLE user_user_group (
+CREATE TABLE user_user_group_1 (
 
   user_id INT NOT NULL,
   user_group_id INT NOT NULL,
@@ -9,7 +9,10 @@ CREATE TABLE user_user_group (
 
 );
 
-CREATE TABLE file_file_group (
+CREATE TABLE user_user_group_2 LIKE user_user_group_1;
+CREATE TABLE user_user_group_3 LIKE user_user_group_1;
+
+CREATE TABLE file_file_group_1 (
 
   file_id INT NOT NULL,
   file_group_id INT NOT NULL,
@@ -20,7 +23,10 @@ CREATE TABLE file_file_group (
 
 );
 
-CREATE TABLE user_group_method_file_group (
+CREATE TABLE file_file_group_2 LIKE file_file_group_1;
+CREATE TABLE file_file_group_3 LIKE file_file_group_1;
+
+CREATE TABLE user_group_method_file_group_1 (
 
   user_group_id INT NOT NULL,
   method ENUM('POST', 'GET', 'PATCH', 'DELETE') NOT NULL,
@@ -29,4 +35,7 @@ CREATE TABLE user_group_method_file_group (
   PRIMARY KEY idx (user_group_id, method, file_group_id)
 
 );
+
+CREATE TABLE user_group_method_file_group_2 LIKE user_group_method_file_group_1;
+CREATE TABLE user_group_method_file_group_3 LIKE user_group_method_file_group_1;
 
