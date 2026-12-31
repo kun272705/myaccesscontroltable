@@ -5,9 +5,7 @@ CREATE TABLE IF NOT EXISTS user_user_group_1 (
   user_id CHAR(11) NOT NULL,
   user_group_id CHAR(11) NOT NULL,
 
-  UNIQUE (user_id, user_group_id),
-
-  KEY user_id_idx (user_id)
+  UNIQUE (user_id, user_group_id)
 
 );
 
@@ -18,9 +16,7 @@ CREATE TABLE IF NOT EXISTS file_file_group_1 (
   file_id CHAR(64) NOT NULL,
   file_group_id CHAR(11) NOT NULL,
 
-  UNIQUE (file_id, file_group_id),
-
-  KEY file_id_idx (file_id)
+  UNIQUE (file_id, file_group_id)
 
 );
 
