@@ -29,7 +29,7 @@ CREATE TABLE IF NOT EXISTS file_file_path_1 (
   pk int unsigned NOT NULL AUTO_INCREMENT,
 
   file_id char(64) NOT NULL,
-  file_path char(211) NOT NULL,
+  file_path char(293) NOT NULL,
 
   PRIMARY KEY (pk),
 
