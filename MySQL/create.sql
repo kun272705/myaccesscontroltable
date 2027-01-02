@@ -2,13 +2,13 @@ CREATE TABLE IF NOT EXISTS user_group_method_file_group_1 (
 
   pk int unsigned NOT NULL AUTO_INCREMENT,
 
-  user_group_name char(37) NOT NULL,
+  user_group char(37) NOT NULL,
   method enum('POST', 'HEAD', 'GET', 'PATCH', 'DELETE') NOT NULL,
-  file_group_name char(37) NOT NULL,
+  file_group char(37) NOT NULL,
 
   PRIMARY KEY (pk),
 
-  UNIQUE KEY user_group_name_method_file_group_name_idx (user_group_name, method, file_group_name)
+  UNIQUE KEY user_group_method_file_group_idx (user_group, method, file_group)
 
 );
 
@@ -16,14 +16,14 @@ CREATE TABLE IF NOT EXISTS user_group_user_1 (
 
   pk int unsigned NOT NULL AUTO_INCREMENT,
 
-  user_group_name char(37) NOT NULL,
-  user_name char(37) NOT NULL,
+  user_group char(37) NOT NULL,
+  user char(37) NOT NULL,
 
   PRIMARY KEY (pk),
 
-  UNIQUE KEY user_group_name_user_name_idx (user_group_name, user_name),
+  UNIQUE KEY user_group_user_idx (user_group, user),
 
-  KEY user_name_idx (user_name)
+  KEY user_idx (user)
 
 );
 
@@ -31,14 +31,14 @@ CREATE TABLE IF NOT EXISTS file_group_file_1 (
 
   pk int unsigned NOT NULL AUTO_INCREMENT,
 
-  file_group_name char(37) NOT NULL,
-  file_path char(131) NOT NULL,
+  file_group char(37) NOT NULL,
+  file char(131) NOT NULL,
 
   PRIMARY KEY (pk),
 
-  UNIQUE KEY file_group_name_file_path_idx (file_group_name, file_path),
+  UNIQUE KEY file_group_file_idx (file_group, file),
 
-  KEY file_path_idx (file_path)
+  KEY file_idx (file)
 
 );
 
