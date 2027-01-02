@@ -7,7 +7,7 @@ CREATE TABLE IF NOT EXISTS user_user_group_1 (
 
   PRIMARY KEY (pk),
 
-  UNIQUE KEY rk (user_name, user_group_name)
+  UNIQUE KEY user_name_user_group_name_idx (user_name, user_group_name)
 
 );
 
@@ -20,7 +20,7 @@ CREATE TABLE IF NOT EXISTS file_file_group_1 (
 
   PRIMARY KEY (pk),
 
-  UNIQUE KEY rk (file_path, file_group_name)
+  UNIQUE KEY file_path_file_group_name_idx (file_path, file_group_name)
 
 );
 
@@ -34,7 +34,7 @@ CREATE TABLE IF NOT EXISTS user_group_method_file_group_1 (
 
   PRIMARY KEY (pk),
 
-  UNIQUE KEY rk (user_group_name, method, file_group_name)
+  UNIQUE KEY user_group_name_method_file_group_name_idx (user_group_name, method, file_group_name)
 
 );
 
