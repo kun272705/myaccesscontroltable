@@ -15,7 +15,7 @@ CREATE TABLE IF NOT EXISTS file_file_group_1 (
 
   pk int unsigned NOT NULL AUTO_INCREMENT,
 
-  file_path char(137) NOT NULL,
+  file_path char(173) NOT NULL,
   file_group_name char(37) NOT NULL,
 
   PRIMARY KEY (pk),
